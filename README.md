@@ -2,7 +2,7 @@
 
 **[▶ Play in your browser](https://dannjt.github.io/zombie-battlefield/)** · **[⬇ Downloads (Windows + Android)](https://github.com/dannjt/zombie-battlefield/releases)**
 
-A first-person wave-survival zombie shooter. Hold the base, upgrade your gear, recruit survivors, and see how many waves you can last. Controller only.
+A first-person wave-survival zombie shooter. Hold the base, upgrade your gear, recruit survivors, and see how many waves you can last. Play with a controller, or with the on-screen touch controls on a tablet.
 
 ![Zombies charging the base at dusk](img/zombies.jpg)
 
@@ -47,7 +47,7 @@ The house is 14 × 12 m with three doors, a bunk room, kitchen, radio desk and w
 | Windows | Download `ZombieBattlefield.exe` from the [Releases page](https://github.com/dannjt/zombie-battlefield/releases). It updates itself. |
 | Android tablet | Download `ZombieBattlefield.apk` from the [Releases page](https://github.com/dannjt/zombie-battlefield/releases) and install it. |
 
-**You need a controller** (Xbox-style, wired or Bluetooth). There are no keyboard, mouse or touch controls.
+**Controller (Xbox-style, wired or Bluetooth) or touch.** On a tablet the on-screen controls appear automatically: left stick to move (push further to run), drag on the right side or from FIRE to look, tap AIM to toggle the sights. There are no keyboard or mouse controls.
 
 | Control | Action |
 |---|---|
