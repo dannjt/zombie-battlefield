@@ -6,14 +6,6 @@ A first-person wave-survival zombie shooter. Hold the base, upgrade your gear, r
 
 ![Zombies charging the base at dusk](img/zombies.jpg)
 
-## About me
-
-I'm a data engineer by day. I work with Snowflake, Airflow and Astronomer, so most of my time is pipelines and not pixels. This is my side project: I wanted to build a game from scratch, start to finish, and actually ship it so people can play it.
-
-I'm building it with Claude as my coding partner. I make the calls on what the game should be, and we iterate: I describe what I want, play it, and say what feels wrong. Every system here, from the zombies to the base to the upgrades, started as one of those conversations.
-
-It's a work in progress and I keep adding to it. If you play it, I'd love to hear what you think.
-
 ## What's in it
 
 - **Waves of zombies** in five body types: walkers, runners, big fat ones, workers and burned. They take damage, bleed, and lose limbs when you shoot them.
